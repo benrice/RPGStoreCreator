@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: CloudFront viewer certificate in us-east-1
+Parameters:
+  Zone:
+    Type: AWS::Route53::HostedZone::Id
+Resources:
+  Certificate:
+    Type: AWS::CertificateManager::Certificate
+    Properties:
+      DomainName: rpg.benrice.me
+      ValidationMethod: DNS
+      DomainValidationOptions:
+        - DomainName: rpg.benrice.me
+          HostedZoneId: !Ref Zone
+Outputs:
+  CertificateArn:
+    Value: !Ref Certificate

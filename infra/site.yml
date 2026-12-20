@@ -1,0 +1,123 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: RPG tools on rpg.benrice.me
+Parameters:
+  Zone:
+    Type: AWS::Route53::HostedZone::Id
+  CertificateArn:
+    Type: String
+  OwnerId:
+    Type: String
+    AllowedPattern: '[0-9]+'
+  RepoId:
+    Type: String
+    AllowedPattern: '[0-9]+'
+Resources:
+  Site:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      VersioningConfiguration: {Status: Enabled}
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      LifecycleConfiguration:
+        Rules:
+          - Id: PruneOldVersions
+            Status: Enabled
+            NoncurrentVersionExpirationInDays: 30
+  Access:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub '${AWS::StackName}-s3'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+  CDN:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        IPV6Enabled: true
+        Aliases: [rpg.benrice.me]
+        DefaultRootObject: index.html
+        ViewerCertificate:
+          AcmCertificateArn: !Ref CertificateArn
+          SslSupportMethod: sni-only
+          MinimumProtocolVersion: TLSv1.2_2021
+        Origins:
+          - Id: website
+            DomainName: !GetAtt Site.RegionalDomainName
+            OriginAccessControlId: !GetAtt Access.Id
+            S3OriginConfig:
+              OriginAccessIdentity: ''
+        DefaultCacheBehavior:
+          TargetOriginId: website
+          ViewerProtocolPolicy: redirect-to-https
+          Compress: true
+          CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
+  PrivateOrigin:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref Site
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: {Service: cloudfront.amazonaws.com}
+            Action: s3:GetObject
+            Resource: !Sub '${Site.Arn}/*'
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub 'arn:aws:cloudfront::${AWS::AccountId}:distribution/${CDN}'
+  DNS:
+    Type: AWS::Route53::RecordSetGroup
+    DependsOn: PrivateOrigin
+    Properties:
+      HostedZoneId: !Ref Zone
+      RecordSets:
+        - Name: rpg.benrice.me.
+          Type: A
+          AliasTarget:
+            DNSName: !GetAtt CDN.DomainName
+            HostedZoneId: Z2FDTNDATAQYW2
+        - Name: rpg.benrice.me.
+          Type: AAAA
+          AliasTarget:
+            DNSName: !GetAtt CDN.DomainName
+            HostedZoneId: Z2FDTNDATAQYW2
+  Publisher:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !Sub 'arn:aws:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com'
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: !Sub 'repo:benrice@${OwnerId}/RPGStoreCreator@${RepoId}:ref:refs/heads/main'
+      Policies:
+        - PolicyName: PublishWeb
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub '${Site.Arn}/*'
+              - Effect: Allow
+                Action: [cloudfront:CreateInvalidation, cloudfront:GetInvalidation]
+                Resource: !Sub 'arn:aws:cloudfront::${AWS::AccountId}:distribution/${CDN}'
+Outputs:
+  RoleArn:
+    Value: !GetAtt Publisher.Arn
+  Bucket:
+    Value: !Ref Site
+  Distribution:
+    Value: !Ref CDN

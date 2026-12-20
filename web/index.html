@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Ledger · RPG Store Creator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e8;color:#253731;font:15px system-ui}header{background:#163d36;color:#fff7dd;border-bottom:4px solid #bd9248}main,header div{max-width:1090px;margin:auto;padding:25px}header div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header div{font:25px Georgia}small,label,summary{font:600 11px system-ui;letter-spacing:1.5px;text-transform:uppercase;color:#806338}header small{color:#dfc384}h1,h2,h3{font:normal 42px Georgia;margin:8px 0}h2{font-size:29px}h3{font-size:21px}button,input,select{font:inherit;border:1px solid #cbc5b4;border-radius:6px;background:#fffdf7;padding:10px;color:inherit;max-width:100%}button,summary,select{cursor:pointer}button{font-weight:600}button:hover,button.active,.primary{background:#1c5046;color:white;border-color:#1c5046}button:disabled{opacity:.45;cursor:default}.grid{display:grid;grid-template-columns:26% 1fr;gap:24px;margin-top:24px}aside button{width:100%;text-align:left;display:block;margin:8px 0;padding:15px;font:19px Georgia}button span{display:block;font:13px system-ui;opacity:.8;margin-top:6px}article,dialog{background:#fffdf7;border:1px solid #dbd2bd;border-radius:10px;padding:22px;color:inherit}section{border-left:3px solid #bc9047;padding:8px 15px;margin:18px 0;background:#f6f1e4;line-height:1.6}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:11px 4px;border-bottom:1px solid #e7dfcf}th{font-size:12px;color:#746143}td:first-child,th:first-child{text-align:left}td button{padding:6px 11px}details{margin:22px 0;line-height:1.8}dialog{width:420px}dialog::backdrop{background:#0c2724aa}dialog input,dialog select{width:100%;margin:5px 0 15px}#notice{color:#235e45;font-weight:600;margin:12px 0}footer{font-size:13px;color:#675f51;margin-top:20px}p{line-height:1.5} @media(max-width:720px){.grid{display:block}aside{margin-bottom:20px}main,header div,article{padding:14px}td{font-size:13px}aside button{padding:9px}h1{font-size:34px}}
+</style>
+<header><div><b>⚖ &nbsp; Market Ledger</b><small>RPG Store Creator &nbsp; / &nbsp; DM edition</small></div></header>
+<main><div class="row"><div><small id="kind"></small><h1 id="place"></h1></div><div class="row"><select aria-label="Settlement" id="places"></select><button class="primary" onclick="newPlace()">+ Settlement</button></div></div>
+<div class="grid"><aside><small>Shop directory</small><nav id="shops"></nav></aside><article id="shop"></article></div>
+<footer>House prices in gold pieces · Changes save in this browser only · Record character gold and equipment on the character sheet.</footer></main>
+<dialog id="modal"><form id="form"></form></dialog>
+<script>
+const $=id=>document.getElementById(id), pick=a=>a[Math.floor(Math.random()*a.length)]
+const types=['General goods','Blacksmith','Magic shop','Jeweler']
+const goods=[
+[['Hemp rope, 50 ft',1],['Sack',.01],['Rations, 1 day',.5],['Torch',.01],['Waterskin',.2],['Bedroll',1],['Lantern',5],['Climbing kit',25],['Spyglass',1000]],
+[['Dagger',2],['Shield',10],['Longsword',15],['Leather armor',10],['Chain mail',75],['Battleaxe',10],['Silvered dagger',102],['Shield +1',500],['Plate armor',1500],['Longsword +1',800]],
+[['Healing potion',50],['Scroll of Light',25],['Scroll of Shield',75],['Driftglobe',350],['Bag of Holding',500],['Greater healing potion',150],['Scroll of Fireball',400],['Cloak of Protection',700],['Ring of Spell Storing',4000]],
+[['Agate',10],['Silver brooch',25],['Moonstone',50],['Garnet',100],['Pearl',100],['Gold necklace',250],['Ruby',1000],['Diamond',5000]]]
+const names=[['Pack & Pin','Trail’s End','The Brass Buckle'],['Ember & Iron','The Red Anvil','Hammerfall'],['The Violet Quill','The Ninth Bell','Star & Vial'],['Amber House','The Gilt Lily','The Faceted Eye']]
+const sizes=['Village','Town','City'], key='market-ledger-v1'
+function generate(name,tier){
+ const shops=[]
+ for(let i of [[0,1],[0,1,2,3],[0,1,2,3,1,2]][tier]){
+  const used=shops.filter(s=>s.i===i).map(s=>s.title)
+  const stock=goods[i].slice(0,[5,7,99][tier]).filter((g,j)=>j<4||Math.random()<.72)
+   .map(([item,price],j)=>({item,cost:Math.round(price*100),qty:j>=6?1:1+Math.floor(Math.random()*[3,6,10][tier])}))
+  shops.push({i,title:pick(names[i].filter(n=>!used.includes(n))),stock,
+   npc:pick(['Tamsin','Merrin','Edda','Jory','Orrin','Fenn','Dara'])+' '+pick(['Thorn','Kestrel','Bell','Ash','Vale','Reed']),
+   folk:pick(['Human','Dwarf','Elf','Halfling']),trait:pick(['Asks what killed the last owner.','Counts coins twice while whispering a prayer.','Offers tea and fishes for rumors.','Insists every blade deserves a name.','Wants news of a missing caravan.']),
+   cha:8+Math.floor(Math.random()*10),dc:Math.random()<.25?0:pick([12,14,16]),cash:[100,1000,6000][tier]*100,log:[]})
+ }
+ return {name,tier,shops}
+}
+let data
+try{data=JSON.parse(localStorage.getItem(key))}catch{}
+data??=[generate('Phandalin',0),generate('Neverwinter',2)]
+let town=0,index=0
+const safe=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const gp=c=>(c/100).toLocaleString('en-US',{maximumFractionDigits:2})+' gp'
+function render(msg=''){
+ try{localStorage.setItem(key,JSON.stringify(data))}catch{msg+=' Storage unavailable. Changes are temporary.'}
+ const p=data[town],s=p.shops[index]
+ $('kind').textContent=sizes[p.tier]+' · '+p.shops.length+' shops'
+ $('place').textContent=p.name
+ $('places').innerHTML=data.map((a,j)=>'<option '+(j===town?'selected':'')+'>'+safe(a.name)+'</option>').join('')
+ $('shops').innerHTML=p.shops.map((a,j)=>'<button class="'+(index===j?'active':'')+'" onclick="index='+j+';render()">'+a.title+'<span>'+types[a.i]+' · '+a.stock.reduce((n,g)=>n+g.qty,0)+' units</span></button>').join('')
+ $('shop').innerHTML=`
+ <div class="row"><div><small>${types[s.i]}</small><h2>${s.title}</h2></div><div><small>Shop funds</small><h3>${gp(s.cash)}</h3></div></div>
+ <section><b>${s.npc}</b> · ${s.folk} · CHA ${s.cha}<br>${s.trait}<br><b>${s.dc?'Persuasion DC '+s.dc+' · 10% better deal on success':'Firm prices'}</b></section>
+ <div class="row"><h3>Inventory</h3><button class="primary" onclick="trade()">Sell to shop</button></div>
+ <div role="status" id="notice">${safe(msg)}</div>
+ <table><thead><tr><th>Item</th><th>Stock</th><th>Each</th><th></th></tr></thead><tbody>
+ ${s.stock.map((g,j)=>`<tr><td>${safe(g.item)}</td><td>${g.qty}</td><td>${gp(g.cost)}</td><td><button onclick="trade(${j})" ${g.qty?'':'disabled'}>Buy</button></td></tr>`).join('')}</tbody></table>
+ <details><summary>Transaction history (${s.log.length})</summary>${s.log.map(a=>'<div>'+safe(a)+'</div>').join('')||'No trades yet.'}</details>`
+}
+$('places').onchange=e=>{town=e.target.selectedIndex;index=0;render()}
+function openForm(html,submit){
+ $("form").oninput=null
+ $('form').innerHTML=html+'<p id="error" role="alert"></p><div class="row"><button type="button" onclick="$(\'modal\').close()">Cancel</button><button class="primary">Confirm</button></div>'
+ $('form').onsubmit=e=>{e.preventDefault();const error=submit();if(error)$('error').textContent=error;else $('modal').close()}
+ $('modal').showModal()
+}
+function newPlace(){
+ openForm('<h2>New settlement</h2><label for="name">Name</label><input id="name" required maxlength="55"><label for="size">Size</label><select id="size"><option>Village · 2 shops</option><option>Town · 4 shops</option><option>City · 6 shops</option></select>',()=>{
+ const name=$('name').value.trim()
+ if(!name||data.some(p=>p.name.toLowerCase()===name.toLowerCase()))return 'Choose a unique settlement name.'
+ town=data.push(generate(name,$('size').selectedIndex))-1;index=0;render()
+ })
+}
+function trade(j){
+ const s=data[town].shops[index],buy=j!==undefined,g=s.stock[j]
+ openForm(`<h2>${buy?'Buy '+safe(g.item):'Sell to '+s.title}</h2>
+ ${buy?'':`<p>Accepts ${types[s.i].toLowerCase()} and other loot you approve. Offers 50% of resale value.</p>
+ <label for="item">Item name</label><input id="item" required maxlength="70" list="known">
+ <datalist id="known">${goods.flat().map(([n])=>'<option>'+n+'</option>').join('')}</datalist>
+ <label for="value">Resale value each (gp)</label><input id="value" type="number" min=".01" max="1000000" step=".01" required>`}
+ <label for="qty">Quantity</label><input id="qty" type="number" min="1" max="${buy?g.qty:999}" value="1" required>
+ ${s.dc?`<label for="roll">Persuasion total · DC ${s.dc}</label><input type="number" id="roll" placeholder="Leave blank for standard price">`:'Firm prices'}
+ <h3 id="quote"></h3>`,()=>{
+ const item=buy?g.item:$('item').value.trim(),qty=+$('qty').value,total=quote()
+ if(!item)return 'Enter an item name.'
+ if(!buy&&total>s.cash)return 'The shop cannot afford this purchase.'
+ if(buy)g.qty-=qty
+ else{
+ const cost=Math.round(100*$('value').value)
+ const old=s.stock.find(a=>a.item.toLowerCase()===item.toLowerCase()&&a.cost===cost)
+ if(old)old.qty+=qty;else s.stock.push({item,cost,qty})
+ }
+ s.cash+=buy?total:-total
+ const msg='Party '+(buy?'bought ':'sold ')+qty+' × '+item+' for '+gp(total)+'.'
+ s.log.unshift(msg);render(msg)
+ })
+ function quote(){
+ const haggle=s.dc&&$('roll').value!==''&&+$('roll').value>=s.dc
+ const cost=buy?g.cost:Math.round(100*$('value').value)
+ const qty=+$('qty').value
+ const total=Math.max(qty,Math.round(cost*qty*(buy?100:50)*(haggle?(buy?90:110):100)/10000))
+ $('quote').textContent=cost>0&&qty>0?(buy?'Party pays ':'Party receives ')+gp(total):'Enter a value for a quote'
+ return total
+ }
+ $('form').oninput=e=>{
+ if(e.target.id==='item'){
+ const known=goods.flat().find(([n])=>n.toLowerCase()===e.target.value.trim().toLowerCase())
+ $('value').value=known?known[1]:''
+ }
+ quote()
+ }
+ quote()
+}
+render()
+</script></html>

@@ -1,0 +1,19 @@
+name: Deploy market to AWS
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node test_logic.cjs
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - run: aws s3 cp web/index.html "s3://$BUCKET/index.html" --cache-control no-cache
+        env:
+          BUCKET: ${{ vars.MARKET_BUCKET }}

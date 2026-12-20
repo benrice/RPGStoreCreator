@@ -1,19 +1,64 @@
-name: Deploy market to AWS
-on: workflow_dispatch
+name: RPG site
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
-  id-token: write
 jobs:
-  deploy:
-    if: github.ref == 'refs/heads/main'
+  check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: node test_logic.cjs
-      - uses: aws-actions/configure-aws-credentials@v4
+      - uses: actions/checkout@v6
         with:
-          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
-          aws-region: ${{ vars.AWS_REGION }}
-      - run: aws s3 cp web/index.html "s3://$BUCKET/index.html" --cache-control no-cache
-        env:
-          BUCKET: ${{ vars.MARKET_BUCKET }}
+          persist-credentials: false
+      - run: node test_logic.cjs
+      - run: python infra/test_setup.py
+      - run: |
+          python -m pip install cfn-lint==1.64.0
+          cfn-lint -r us-east-1 -t infra/certificate.yml
+          cfn-lint -r us-west-2 -t infra/site.yml
+  publish:
+    needs: check
+    if: github.repository == 'benrice/RPGStoreCreator' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: rpg-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      BUCKET: ${{ vars.RPG_BUCKET }}
+      CDN: ${{ vars.RPG_DISTRIBUTION }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Skip superseded commits
+        id: head
+        run: |
+          if [[ "$(git rev-parse HEAD)" == "$GITHUB_SHA" ]]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "A newer commit is on main. Skipping this deployment."
+          fi
+      - uses: aws-actions/configure-aws-credentials@v5
+        if: steps.head.outputs.current == 'true'
+        with:
+          aws-region: us-west-2
+          role-to-assume: ${{ vars.RPG_ROLE_ARN }}
+      - name: Publish assets then index and verify HTTPS
+        if: steps.head.outputs.current == 'true'
+        run: |
+          set -euo pipefail
+          : "${BUCKET:?missing RPG_BUCKET}" "${CDN:?missing RPG_DISTRIBUTION}"
+          aws s3 cp web/ "s3://$BUCKET/" --recursive --exclude index.html --no-follow-symlinks --cache-control 'max-age=0,must-revalidate'
+          aws s3 cp web/index.html "s3://$BUCKET/index.html" --content-type 'text/html; charset=utf-8' --cache-control 'no-cache'
+          id=$(aws cloudfront create-invalidation --distribution-id "$CDN" --paths '/*' --query Invalidation.Id --output text)
+          aws cloudfront wait invalidation-completed --distribution-id "$CDN" --id "$id"
+          curl -fsS --retry 6 --retry-all-errors https://rpg.benrice.me/ -o "$RUNNER_TEMP/live.html"
+          cmp web/index.html "$RUNNER_TEMP/live.html"

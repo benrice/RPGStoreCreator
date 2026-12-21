@@ -67,3 +67,26 @@ This work includes material from the System Reference Document 5.2.1 (“SRD 5.2
 Equipment facts are reorganized into JSON, with normalized names, units,
 edition mappings, links and original merchant metadata. Include these notices
 when distributing the data or integrating it into the public site.
+
+## Packs and adventuring supplies
+
+    python -m catalog --pack explorers_pack
+    python -m catalog --pack priests_pack --edition 2014
+    python -m catalog --category tool
+    python -m catalog --category spellcasting
+    python -m catalog --merchant general_goods
+
+Each pack has a components map for each edition. A positive integer means
+that many sale lots. One bag of ball bearings counts once. The loader rejects
+unknown, cross-edition and nested pack references. Pack prices are explicit.
+A missing component price makes the total unknown. Records with no individual
+sale price in this increment are marked unavailable in that edition.
+The 2014 rope in packs is hempen. Book of lore uses the standard book price.
+Generic scrolls are pricing entries pending specific spell selection.
+
+To estimate how many full packs a merchant could assemble, pass available
+quantities by item ID to quote_pack(items, "explorers_pack").buildable(stock).
+Use nonnegative lot counts from one merchant. This preview does not reserve
+or consume stock. Preassembled stock is separate. Never add component costs
+to the listed price. Any eventual assembly transaction must update inventory
+atomically. No changes to the deployed storefront in this increment.

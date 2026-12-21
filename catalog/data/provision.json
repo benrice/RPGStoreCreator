@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rations",
+    "name": "Rations",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "weight_lb": 2.0,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "rations",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 50,
+        "weight_lb": 2.0,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "rations",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  }
+]

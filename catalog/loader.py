@@ -39,6 +39,8 @@ def select(items: dict[str, Item], *, edition: Edition = "2024",
         definition = item.resolve(edition)
         if category and definition.category != category:
             continue
+        if not definition.supply.tradeable or definition.supply.availability == "unavailable":
+            continue
         if merchant and merchant not in definition.supply.merchant_types:
             continue
         result[key] = definition

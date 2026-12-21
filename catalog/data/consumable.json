@@ -1,0 +1,306 @@
+[
+  {
+    "id": "acid",
+    "name": "Acid",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "alchemical",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "alchemical",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "alchemists_fire",
+    "name": "Alchemist's Fire",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "alchemical",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5000,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "alchemical",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "antitoxin",
+    "name": "Antitoxin",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "alchemical",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5000,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "alchemical",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "basic_poison",
+    "name": "Basic Poison",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10000,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "poison",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "apothecary"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10000,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "poison",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "apothecary"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "holy_water",
+    "name": "Holy Water",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "holy_water",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "consumable",
+        "subcategory": "holy_water",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "potion_of_healing",
+    "name": "Potion of Healing",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "weight_lb": 0.5,
+        "stackable": true,
+        "consumable": true,
+        "magic": {
+          "kind": "potion",
+          "rarity": "common"
+        },
+        "effect": {
+          "effect": "2d4 + 2 HP",
+          "uses": 1,
+          "activation": "action"
+        },
+        "category": "consumable",
+        "subcategory": "potion",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist",
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5000,
+        "weight_lb": 0.5,
+        "stackable": true,
+        "consumable": true,
+        "magic": {
+          "kind": "potion",
+          "rarity": "common"
+        },
+        "effect": {
+          "effect": "2d4 + 2 HP",
+          "uses": 1,
+          "activation": "bonus_action"
+        },
+        "category": "consumable",
+        "subcategory": "potion",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "alchemist",
+            "magic"
+          ]
+        }
+      }
+    }
+  }
+]

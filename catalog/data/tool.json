@@ -1,0 +1,1716 @@
+[
+  {
+    "id": "alchemists_supplies",
+    "name": "Alchemist's Supplies",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "weight_lb": 8.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5000,
+        "weight_lb": 8.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bagpipes",
+    "name": "Bagpipes",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3000,
+        "weight_lb": 6.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3000,
+        "weight_lb": 6.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "brewers_supplies",
+    "name": "Brewer's Supplies",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2000,
+        "weight_lb": 9.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2000,
+        "weight_lb": 9.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "calligraphers_supplies",
+    "name": "Calligrapher's Supplies",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 5.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "carpenters_tools",
+    "name": "Carpenter's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 800,
+        "weight_lb": 6.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 800,
+        "weight_lb": 6.0,
+        "tool_ability": "strength",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "cartographers_tools",
+    "name": "Cartographer's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1500,
+        "weight_lb": 6.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1500,
+        "weight_lb": 6.0,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "cobblers_tools",
+    "name": "Cobbler's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 5.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "cooks_utensils",
+    "name": "Cook's Utensils",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 8.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 8.0,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "dice_set",
+    "name": "Dice Set",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10,
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "disguise_kit",
+    "name": "Disguise Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 3.0,
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 3.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "dragonchess_set",
+    "name": "Dragonchess Set",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 0.5,
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "drum",
+    "name": "Drum",
+    "editions": {
+      "2014": {
+        "base_value_cp": 600,
+        "weight_lb": 3.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 600,
+        "weight_lb": 3.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "dulcimer",
+    "name": "Dulcimer",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 10.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 10.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "flute",
+    "name": "Flute",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 1.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 1.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "forgery_kit",
+    "name": "Forgery Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1500,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1500,
+        "weight_lb": 5.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "glassblowers_tools",
+    "name": "Glassblower's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3000,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3000,
+        "weight_lb": 5.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "herbalism_kit",
+    "name": "Herbalism Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 3.0,
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 3.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "horn",
+    "name": "Horn",
+    "editions": {
+      "2014": {
+        "base_value_cp": 300,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 300,
+        "weight_lb": 2.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "jewelers_tools",
+    "name": "Jeweler's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "leatherworkers_tools",
+    "name": "Leatherworker's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 5.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "lute",
+    "name": "Lute",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3500,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3500,
+        "weight_lb": 2.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "lyre",
+    "name": "Lyre",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3000,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3000,
+        "weight_lb": 2.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "masons_tools",
+    "name": "Mason's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 8.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 8.0,
+        "tool_ability": "strength",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "navigators_tools",
+    "name": "Navigator's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "painters_supplies",
+    "name": "Painter's Supplies",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 5.0,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "pan_flute",
+    "name": "Pan Flute",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1200,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1200,
+        "weight_lb": 2.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "playing_card_set",
+    "name": "Playing Card Set",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 50,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "poisoners_kit",
+    "name": "Poisoner's Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "weight_lb": 2.0,
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5000,
+        "weight_lb": 2.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "potters_tools",
+    "name": "Potter's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 3.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 3.0,
+        "tool_ability": "intelligence",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "shawm",
+    "name": "Shawm",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 1.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 1.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "smiths_tools",
+    "name": "Smith's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2000,
+        "weight_lb": 8.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2000,
+        "weight_lb": 8.0,
+        "tool_ability": "strength",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "thieves_tools",
+    "name": "Thieves' Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "specialist",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "three_dragon_ante_set",
+    "name": "Three-Dragon Ante Set",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "tool_ability": "wisdom",
+        "category": "tool",
+        "subcategory": "gaming",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "tinkers_tools",
+    "name": "Tinker's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "weight_lb": 10.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5000,
+        "weight_lb": 10.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "viol",
+    "name": "Viol",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3000,
+        "weight_lb": 1.0,
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3000,
+        "weight_lb": 1.0,
+        "tool_ability": "charisma",
+        "category": "tool",
+        "subcategory": "instrument",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "music"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "weavers_tools",
+    "name": "Weaver's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "woodcarvers_tools",
+    "name": "Woodcarver's Tools",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "tool_ability": "dexterity",
+        "category": "tool",
+        "subcategory": "artisan",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tools"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "artisan"
+          ]
+        }
+      }
+    }
+  }
+]

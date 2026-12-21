@@ -13,19 +13,28 @@ class EquipmentTests(unittest.TestCase):
         cls.legacy = select(cls.items, edition="2014", firearms=True)
 
     def test_coverage(self):
-        self.assertEqual(Counter(x.category for x in self.current.values()),
+        def equipment(rows):
+            return Counter(d.category for key, d in rows.items()
+                           if d.category in {"weapon", "armor", "ammunition"} or key == "net")
+        self.assertEqual(equipment(self.current),
                          dict(weapon=38, armor=13, ammunition=5, gear=1))
-        self.assertEqual(Counter(x.category for x in self.legacy.values()),
+        self.assertEqual(equipment(self.legacy),
                          dict(weapon=37, armor=13, ammunition=4))
-        self.assertEqual(sum(len(i.editions) for i in self.items.values()), 111)
+        self.assertEqual(sum(len(i.editions) for i in self.items.values()
+                             if i.resolve().category in {"weapon", "armor", "ammunition"}
+                             or i.id == "net"), 111)
 
     def test_fields(self):
         for item in self.items.values():
             for edition, d in item.editions.items():
                 with self.subTest(item=item.id, edition=edition):
-                    self.assertGreater(d.base_value_cp, 0)
+                    if d.base_value_cp is None:
+                        self.assertFalse(d.supply.tradeable)
+                    else:
+                        self.assertGreater(d.base_value_cp, 0)
                     self.assertTrue(d.sources[0].url)
-                    self.assertTrue(d.supply.merchant_types)
+                    if d.supply.tradeable:
+                        self.assertTrue(d.supply.merchant_types)
                     self.assertEqual(d.weapon is not None, d.category == 'weapon')
                     self.assertEqual(d.armor is not None, d.category == 'armor')
                     if d.weapon:
@@ -70,7 +79,7 @@ class EquipmentTests(unittest.TestCase):
     def test_firearms_opt_in(self):
         extras = {'pistol', 'musket', 'firearm_bullets'}
         self.assertEqual(self.current.keys() - select(self.items).keys(), extras)
-        self.assertEqual(self.current.keys() - self.legacy.keys(), extras)
+        self.assertEqual(extras & self.legacy.keys(), set())
         self.assertEqual(set(select(self.items, merchant='gunsmith', firearms=True)), extras)
 
     def test_merchant(self):

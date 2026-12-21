@@ -82,6 +82,9 @@ class Supply(Model):
 
 class Definition(Model):
     """Each edition stores a complete definition. No implicit field merging."""
+    components: dict[Key, Positive] = Field(default_factory=dict)
+    tool_ability: Literal["strength", "dexterity", "constitution", "intelligence",
+                          "wisdom", "charisma"] | None = None
     category: Category
     subcategory: Key
     sources: list[Source] = Field(min_length=1)
@@ -202,6 +205,12 @@ class Market(Model):
         items, services = by_id(self.items), by_id(self.services)
         by_id(self.settlements)
         for item in self.items:
+            for edition, definition in item.editions.items():
+                for key in definition.components:
+                    if key not in items or edition not in items[key].editions:
+                        raise ValueError(f"{item.id} needs {key} in {edition}")
+                    if items[key].editions[edition].components:
+                        raise ValueError(f"Nested packs are unsupported: {item.id} -> {key}")
             seen = {item.id}
             parent = item.base_item_id
             while parent:

@@ -1,5 +1,2246 @@
 [
   {
+    "id": "abacus",
+    "name": "Abacus",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "alms_box",
+    "name": "Alms Box",
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "pack_component",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      }
+    }
+  },
+  {
+    "id": "backpack",
+    "name": "Backpack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "ball_bearings",
+    "name": "Ball Bearings",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 2.0,
+        "units_per_package": 1000,
+        "unit": "bag",
+        "stackable": true,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 2.0,
+        "unit": "bag",
+        "stackable": true,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "barrel",
+    "name": "Barrel",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 70.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 70.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "basket",
+    "name": "Basket",
+    "editions": {
+      "2014": {
+        "base_value_cp": 40,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 40,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bedroll",
+    "name": "Bedroll",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 7.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 7.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bell",
+    "name": "Bell",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "blanket",
+    "name": "Blanket",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "weight_lb": 3.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 50,
+        "weight_lb": 3.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "block_and_tackle",
+    "name": "Block and Tackle",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bolt_case",
+    "name": "Bolt Case",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "book",
+    "name": "Book",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bullseye_lantern",
+    "name": "Bullseye Lantern",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "burglars_pack",
+    "name": "Burglar's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1600,
+        "components": {
+          "backpack": 1,
+          "ball_bearings": 1,
+          "string": 1,
+          "bell": 1,
+          "candle": 5,
+          "crowbar": 1,
+          "hammer": 1,
+          "piton": 10,
+          "hooded_lantern": 1,
+          "oil": 2,
+          "rations": 5,
+          "tinderbox": 1,
+          "waterskin": 1,
+          "rope": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1600,
+        "weight_lb": 42.0,
+        "components": {
+          "backpack": 1,
+          "ball_bearings": 1,
+          "bell": 1,
+          "candle": 10,
+          "crowbar": 1,
+          "hooded_lantern": 1,
+          "oil": 7,
+          "rations": 5,
+          "rope": 1,
+          "tinderbox": 1,
+          "waterskin": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "caltrops",
+    "name": "Caltrops",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 2.0,
+        "units_per_package": 20,
+        "unit": "bag",
+        "stackable": true,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 2.0,
+        "unit": "bag",
+        "stackable": true,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "candle",
+    "name": "Candle",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "censer",
+    "name": "Censer",
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "pack_component",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      }
+    }
+  },
+  {
+    "id": "chain",
+    "name": "Chain",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "chalk",
+    "name": "Chalk",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "chest",
+    "name": "Chest",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 25.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 25.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "climbers_kit",
+    "name": "Climber's Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 12.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 12.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "crowbar",
+    "name": "Crowbar",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "diplomats_pack",
+    "name": "Diplomat's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3900,
+        "components": {
+          "chest": 1,
+          "map_case": 2,
+          "fine_clothes": 1,
+          "ink": 1,
+          "ink_pen": 1,
+          "lamp": 1,
+          "oil": 2,
+          "paper": 5,
+          "perfume": 1,
+          "sealing_wax": 1,
+          "soap": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3900,
+        "weight_lb": 39.0,
+        "components": {
+          "chest": 1,
+          "fine_clothes": 1,
+          "ink": 1,
+          "ink_pen": 5,
+          "lamp": 1,
+          "map_case": 2,
+          "oil": 4,
+          "paper": 5,
+          "parchment": 5,
+          "perfume": 1,
+          "tinderbox": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "dungeoneers_pack",
+    "name": "Dungeoneer's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1200,
+        "components": {
+          "backpack": 1,
+          "crowbar": 1,
+          "hammer": 1,
+          "piton": 10,
+          "torch": 10,
+          "tinderbox": 1,
+          "rations": 10,
+          "waterskin": 1,
+          "rope": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1200,
+        "weight_lb": 55.0,
+        "components": {
+          "backpack": 1,
+          "caltrops": 1,
+          "crowbar": 1,
+          "oil": 2,
+          "rations": 10,
+          "rope": 1,
+          "tinderbox": 1,
+          "torch": 10,
+          "waterskin": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "entertainers_pack",
+    "name": "Entertainer's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 4000,
+        "components": {
+          "backpack": 1,
+          "bedroll": 1,
+          "costume": 2,
+          "candle": 5,
+          "rations": 5,
+          "waterskin": 1,
+          "disguise_kit": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 4000,
+        "weight_lb": 58.5,
+        "components": {
+          "backpack": 1,
+          "bedroll": 1,
+          "bell": 1,
+          "bullseye_lantern": 1,
+          "costume": 3,
+          "mirror": 1,
+          "oil": 8,
+          "rations": 9,
+          "tinderbox": 1,
+          "waterskin": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "explorers_pack",
+    "name": "Explorer's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "components": {
+          "backpack": 1,
+          "bedroll": 1,
+          "mess_kit": 1,
+          "tinderbox": 1,
+          "torch": 10,
+          "rations": 10,
+          "waterskin": 1,
+          "rope": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 55.0,
+        "components": {
+          "backpack": 1,
+          "bedroll": 1,
+          "oil": 2,
+          "rations": 10,
+          "rope": 1,
+          "tinderbox": 1,
+          "torch": 10,
+          "waterskin": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "fishing_tackle",
+    "name": "Fishing Tackle",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 4.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "flask",
+    "name": "Flask",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "glass_bottle",
+    "name": "Glass Bottle",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "grappling_hook",
+    "name": "Grappling Hook",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 4.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 4.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "hammer",
+    "name": "Hammer",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 3.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "healers_kit",
+    "name": "Healer's Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 3.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 3.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "hooded_lantern",
+    "name": "Hooded Lantern",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "hourglass",
+    "name": "Hourglass",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "hunting_trap",
+    "name": "Hunting Trap",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 25.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 25.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "incense",
+    "name": "Incense",
+    "editions": {
+      "2014": {
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "pack_component",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      }
+    }
+  },
+  {
+    "id": "ink",
+    "name": "Ink",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "ink_pen",
+    "name": "Ink Pen",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "iron_pot",
+    "name": "Iron Pot",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "iron_spikes",
+    "name": "Iron Spikes",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "units_per_package": 10,
+        "unit": "bundle",
+        "stackable": true,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "units_per_package": 10,
+        "unit": "bundle",
+        "stackable": true,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "jug",
+    "name": "Jug",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2,
+        "weight_lb": 4.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2,
+        "weight_lb": 4.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "ladder",
+    "name": "Ladder",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10,
+        "weight_lb": 25.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "weight_lb": 25.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "lamp",
+    "name": "Lamp",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 50,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "lock",
+    "name": "Lock",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "magnifying_glass",
+    "name": "Magnifying Glass",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10000,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10000,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "manacles",
+    "name": "Manacles",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 6.0,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 6.0,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "map",
+    "name": "Map",
+    "editions": {
+      "2024": {
+        "base_value_cp": 100,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "map_case",
+    "name": "Map Case",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "merchants_scale",
+    "name": "Merchant's Scale",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 3.0,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "mess_kit",
+    "name": "Mess Kit",
+    "editions": {
+      "2014": {
+        "base_value_cp": 20,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "miners_pick",
+    "name": "Miner's Pick",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 0.5,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 0.5,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
     "id": "net",
     "name": "Net",
     "tags": [],
@@ -55,6 +2296,1175 @@
           "properties": [
             "Special",
             "Thrown"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "oil",
+    "name": "Oil",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "editions": {
+      "2014": {
+        "base_value_cp": 20,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 20,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "parchment",
+    "name": "Parchment",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "perfume",
+    "name": "Perfume",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "piton",
+    "name": "Piton",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5,
+        "weight_lb": 0.25,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "pole",
+    "name": "Pole",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5,
+        "weight_lb": 7.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5,
+        "weight_lb": 7.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "portable_ram",
+    "name": "Portable Ram",
+    "editions": {
+      "2014": {
+        "base_value_cp": 400,
+        "weight_lb": 35.0,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 400,
+        "weight_lb": 35.0,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "pouch",
+    "name": "Pouch",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 50,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "priests_pack",
+    "name": "Priest's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1900,
+        "components": {
+          "backpack": 1,
+          "blanket": 1,
+          "candle": 10,
+          "tinderbox": 1,
+          "alms_box": 1,
+          "incense": 2,
+          "censer": 1,
+          "vestments": 1,
+          "rations": 2,
+          "waterskin": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "temple"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 3300,
+        "weight_lb": 29.0,
+        "components": {
+          "backpack": 1,
+          "blanket": 1,
+          "holy_water": 1,
+          "lamp": 1,
+          "rations": 7,
+          "robe": 1,
+          "tinderbox": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "temple"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "quiver",
+    "name": "Quiver",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "rope",
+    "name": "Rope",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sack",
+    "name": "Sack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1,
+        "weight_lb": 0.5,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1,
+        "weight_lb": 0.5,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sand_bag",
+    "name": "Sand Bag",
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "pack_component",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      }
+    }
+  },
+  {
+    "id": "scholars_pack",
+    "name": "Scholar's Pack",
+    "editions": {
+      "2014": {
+        "base_value_cp": 4000,
+        "components": {
+          "backpack": 1,
+          "book": 1,
+          "ink": 1,
+          "ink_pen": 1,
+          "parchment": 10,
+          "sand_bag": 1,
+          "small_knife": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 4000,
+        "weight_lb": 22.0,
+        "components": {
+          "backpack": 1,
+          "book": 1,
+          "ink": 1,
+          "ink_pen": 1,
+          "lamp": 1,
+          "oil": 10,
+          "parchment": 10,
+          "tinderbox": 1
+        },
+        "category": "gear",
+        "subcategory": "equipment_pack",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sealing_wax",
+    "name": "Sealing Wax",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "category": "gear",
+        "subcategory": "stationery",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "shovel",
+    "name": "Shovel",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "signal_whistle",
+    "name": "Signal Whistle",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 5,
+        "category": "gear",
+        "subcategory": "security",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "silk_rope",
+    "name": "Silk Rope",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sledgehammer",
+    "name": "Sledgehammer",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 10.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "blacksmith"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "small_knife",
+    "name": "Small Knife",
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "pack_component",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      }
+    }
+  },
+  {
+    "id": "soap",
+    "name": "Soap",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "spyglass",
+    "name": "Spyglass",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100000,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100000,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "string",
+    "name": "String",
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "pack_component",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "category": "gear",
+        "subcategory": "exploration",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "tent",
+    "name": "Tent",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 20.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 20.0,
+        "category": "gear",
+        "subcategory": "survival",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "tinderbox",
+    "name": "Tinderbox",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 50,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "torch",
+    "name": "Torch",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1,
+        "weight_lb": 1.0,
+        "stackable": true,
+        "consumable": true,
+        "category": "gear",
+        "subcategory": "lighting",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "vial",
+    "name": "Vial",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "waterskin",
+    "name": "Waterskin",
+    "editions": {
+      "2014": {
+        "base_value_cp": 20,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 20,
+        "weight_lb": 5.0,
+        "category": "gear",
+        "subcategory": "containers",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "whetstone",
+    "name": "Whetstone",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1,
+        "weight_lb": 1.0,
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods"
           ]
         }
       }

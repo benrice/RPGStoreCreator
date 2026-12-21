@@ -3,7 +3,7 @@
 Run from the repository root with Python 3.10+ in a virtual environment.
 
     python -m pip install -r catalog/requirements.txt
-    python -m unittest catalog.test_model -v
+    python -m unittest discover -s catalog -t . -v
 
 The example is a test fixture. It contains invented fees, times and stock rules.
 Keep these files outside web/. Market is a validation model for DM data, not
@@ -31,3 +31,39 @@ Do not commit private campaign data to the public repository.
   Settlement size can influence provider supply later. No automatic generator,
   spell resolution, time advancement or pricing engine is included.
 - This package has no runtime connection to the live static prototype.
+
+## Equipment catalog
+
+From the project root, preview the data without an AWS connection.
+
+    python -m catalog
+    python -m catalog --merchant blacksmith
+    python -m catalog --category ammunition --firearms
+    python -m catalog --item trident --edition 2014
+    python -m catalog --item trident --edition 2024
+
+The JSON arrays under data/ are the source of truth for the Python catalog.
+Keep one record per stable item ID, grouped by the default edition category.
+The net lives in gear.json and appears in 2014 weapon queries. The former
+example.json remains a separate test fixture. Do not combine it with data/.
+
+Use loader.load_catalog() for all records and loader.select() for active items.
+Selection prefers 2024 with fallback to 2014. Explicit 2014 selection is strict.
+Firearms and their ammunition require firearms=True. Price in copper and
+weight in pounds apply to one package. A missing weight means unspecified.
+The 2014 net uses "none" for both damage fields. A shield adds to AC.
+
+Merchant eligibility, availability and restocking are editable campaign
+assumptions. Merchant filters show eligible goods before settlement size,
+stock rolls and shop overrides. They do not change any live inventories.
+The browser prototype still uses its own starter data.
+
+## Attribution for catalog/data
+
+This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Equipment facts are reorganized into JSON, with normalized names, units,
+edition mappings, links and original merchant metadata. Include these notices
+when distributing the data or integrating it into the public site.

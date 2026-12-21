@@ -1,0 +1,769 @@
+[
+  {
+    "id": "breastplate",
+    "name": "Breastplate",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 40000,
+        "weight_lb": 20.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "scarce",
+          "minimum_size": "town"
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 14,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 40000,
+        "weight_lb": 20.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "scarce",
+          "minimum_size": "town"
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 14,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "chain_mail",
+    "name": "Chain Mail",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 7500,
+        "weight_lb": 55.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 16,
+          "strength_required": 13
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 7500,
+        "weight_lb": 55.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 16,
+          "strength_required": 13
+        }
+      }
+    }
+  },
+  {
+    "id": "chain_shirt",
+    "name": "Chain Shirt",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 20.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 13,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 20.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 13,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "half_plate_armor",
+    "name": "Half Plate Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 75000,
+        "weight_lb": 40.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "scarce",
+          "minimum_size": "town"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 15,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 75000,
+        "weight_lb": 40.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "scarce",
+          "minimum_size": "town"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 15,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "hide_armor",
+    "name": "Hide Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 12.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 12,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 12.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 12,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "leather_armor",
+    "name": "Leather Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "light",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 11,
+          "dexterity": "full"
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "light",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 11,
+          "dexterity": "full"
+        }
+      }
+    }
+  },
+  {
+    "id": "padded_armor",
+    "name": "Padded Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "light",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 8.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 11,
+          "dexterity": "full"
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "light",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 8.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 11,
+          "dexterity": "full"
+        }
+      }
+    }
+  },
+  {
+    "id": "plate_armor",
+    "name": "Plate Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 150000,
+        "weight_lb": 65.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "scarce",
+          "minimum_size": "town"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 18,
+          "strength_required": 15
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 150000,
+        "weight_lb": 65.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "scarce",
+          "minimum_size": "town"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 18,
+          "strength_required": 15
+        }
+      }
+    }
+  },
+  {
+    "id": "ring_mail",
+    "name": "Ring Mail",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 3000,
+        "weight_lb": 40.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 14
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 3000,
+        "weight_lb": 40.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 14
+        }
+      }
+    }
+  },
+  {
+    "id": "scale_mail",
+    "name": "Scale Mail",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 45.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 14,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "medium",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 45.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 14,
+          "dexterity": "capped",
+          "dex_cap": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "shield",
+    "name": "Shield",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "shield",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "ac_bonus": 2
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "shield",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "ac_bonus": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "splint_armor",
+    "name": "Splint Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 20000,
+        "weight_lb": 60.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 17,
+          "strength_required": 15
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "heavy",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 20000,
+        "weight_lb": 60.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "armor": {
+          "stealth_disadvantage": true,
+          "base_ac": 17,
+          "strength_required": 15
+        }
+      }
+    }
+  },
+  {
+    "id": "studded_leather_armor",
+    "name": "Studded Leather Armor",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "armor",
+        "subcategory": "light",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 4500,
+        "weight_lb": 13.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 12,
+          "dexterity": "full"
+        }
+      },
+      "2014": {
+        "category": "armor",
+        "subcategory": "light",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Armor"
+          }
+        ],
+        "base_value_cp": 4500,
+        "weight_lb": 13.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "armorer"
+          ]
+        },
+        "armor": {
+          "stealth_disadvantage": false,
+          "base_ac": 12,
+          "dexterity": "full"
+        }
+      }
+    }
+  }
+]

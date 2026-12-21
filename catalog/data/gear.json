@@ -1,0 +1,63 @@
+[
+  {
+    "id": "net",
+    "name": "Net",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "gear",
+        "subcategory": "utility",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "general_goods"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "none",
+          "damage_type": "none",
+          "range_ft": [
+            5,
+            15
+          ],
+          "properties": [
+            "Special",
+            "Thrown"
+          ]
+        }
+      }
+    }
+  }
+]

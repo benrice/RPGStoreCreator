@@ -50,7 +50,7 @@ jobs:
           else
             echo "A newer commit is on main. Skipping this deployment."
           fi
-      - uses: aws-actions/configure-aws-credentials@v5
+      - uses: aws-actions/configure-aws-credentials@v6
         if: steps.head.outputs.current == 'true'
         with:
           aws-region: us-west-2

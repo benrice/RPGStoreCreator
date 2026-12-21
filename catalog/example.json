@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "longsword", "name": "Longsword", "tags": ["sword"],
+      "editions": {
+        "2014": {
+          "category": "weapon", "subcategory": "martial_melee",
+          "sources": [{"title": "Basic Rules 2014", "kind": "official", "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment", "reference": "Weapons table"}],
+          "base_value_cp": 1500, "weight_lb": 3,
+          "weapon": {"weapon_class":"martial","range_type":"melee","damage":"1d8","damage_type":"slashing","properties":["Versatile"],"versatile_damage":"1d10"}
+        },
+        "2024": {
+          "category": "weapon", "subcategory": "martial_melee",
+          "sources": [{"title": "Basic Rules 2024", "kind": "official", "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment", "reference": "Weapons table"}],
+          "base_value_cp": 1500, "weight_lb": 3,
+          "weapon": {"weapon_class":"martial","range_type":"melee","damage":"1d8","damage_type":"slashing","properties":["Versatile"],"versatile_damage":"1d10","mastery":"Sap"},
+          "supply":{"merchant_types":["blacksmith"],"interval_days":7,"probability":0.75}
+        }
+      }
+    },
+    {
+      "id":"lantern_cart","name":"Lantern Cart",
+      "editions":{"2024":{"category":"vehicle","subcategory":"land","sources":[{"kind":"homebrew","title":"Campaign notes","reference":"Travel"}],"supply":{"restockable":false}}}
+    }
+  ],
+  "services":[{"id":"identify","name":"Identify a magic item","unit":"per_item"}],
+  "settlements":[
+    {
+      "id":"edgewood","size":"village",
+      "providers":[{"id":"mira","name":"Mira Vale","service_ids":["identify"]}],
+      "shops":[{"id":"violet_quill","kind":"magic","keeper_id":"mira"}],
+      "offerings":[{"shop_id":"violet_quill","service_id":"identify","provider_id":"mira","fee_cp":7500,"turnaround_minutes":60}]
+    },
+    {
+      "id":"neverwinter","size":"city",
+      "providers":[{"id":"orrin","name":"Orrin Bell"},{"id":"edda","name":"Edda Ash","service_ids":["identify"]}],
+      "shops":[{"id":"ember_iron","kind":"blacksmith","keeper_id":"orrin"},{"id":"star_vial","kind":"magic","keeper_id":"edda"}],
+      "offerings":[
+        {"shop_id":"ember_iron","service_id":"identify","provider_id":"edda","fee_cp":3500,"turnaround_minutes":120,"categories":["weapon","armor"]},
+        {"shop_id":"star_vial","service_id":"identify","provider_id":"edda","fee_cp":2500,"turnaround_minutes":30}
+      ]
+    }
+  ],
+  "stock":[{"shop_id":"ember_iron","item_id":"longsword","quantity":3}]
+}

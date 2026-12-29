@@ -1,0 +1,885 @@
+[
+  {
+    "id": "signet_ring",
+    "name": "Signet Ring",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "category": "jewelry",
+        "subcategory": "ring",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "gold_bracelet",
+    "name": "Gold Bracelet",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "base_value_cp": 2500,
+        "description": "A slender gold wrist band.",
+        "materials": [
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 25 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "base_value_cp": 2500,
+        "description": "A slender gold wrist band.",
+        "materials": [
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 25 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "portrait_locket",
+    "name": "Portrait Locket",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "locket",
+        "base_value_cp": 2500,
+        "description": "A hinged gold case holds a miniature portrait.",
+        "materials": [
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 25 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "locket",
+        "base_value_cp": 2500,
+        "description": "A hinged gold case holds a miniature portrait.",
+        "materials": [
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 25 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "bloodstone_ring",
+    "name": "Bloodstone Ring",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "ring",
+        "base_value_cp": 25000,
+        "description": "Dark bloodstones sit in a gold band.",
+        "materials": [
+          "gold",
+          "bloodstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "ring",
+        "base_value_cp": 25000,
+        "description": "Dark bloodstones sit in a gold band.",
+        "materials": [
+          "gold",
+          "bloodstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "ornate_gold_bracelet",
+    "name": "Ornate Gold Bracelet",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "base_value_cp": 25000,
+        "description": "A broad cuff of heavy gold.",
+        "materials": [
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "base_value_cp": 25000,
+        "description": "Small jewels decorate the gold cuff.",
+        "materials": [
+          "gold",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "silver_pendant",
+    "name": "Silver Pendant",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "base_value_cp": 25000,
+        "description": "A single stone hangs from a silver necklace.",
+        "materials": [
+          "silver",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "base_value_cp": 25000,
+        "description": "A single stone hangs from a silver necklace.",
+        "materials": [
+          "silver",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "bronze_crown",
+    "name": "Bronze Crown",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "crown",
+        "base_value_cp": 25000,
+        "description": "A polished bronze coronet.",
+        "materials": [
+          "bronze"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "crown",
+        "base_value_cp": 25000,
+        "description": "A polished bronze coronet.",
+        "materials": [
+          "bronze"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 250 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "dragon_comb",
+    "name": "Dragon Comb",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "comb",
+        "base_value_cp": 75000,
+        "description": "A golden dragon curls along the spine, with a garnet for each eye.",
+        "materials": [
+          "gold",
+          "garnet"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 750 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "comb",
+        "base_value_cp": 75000,
+        "description": "A golden dragon curls along the spine, with a garnet for each eye.",
+        "materials": [
+          "gold",
+          "garnet"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 750 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "two_tone_brooch",
+    "name": "Two Tone Brooch",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "brooch",
+        "base_value_cp": 75000,
+        "description": "Interlocking loops of gold and silver form a cloak pin.",
+        "materials": [
+          "silver",
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 750 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "brooch",
+        "base_value_cp": 75000,
+        "description": "Interlocking loops of gold and silver form a cloak pin.",
+        "materials": [
+          "silver",
+          "gold"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 750 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "fire_opal_chain",
+    "name": "Fire Opal Chain",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "base_value_cp": 250000,
+        "description": "A fire opal hangs from delicate gold links.",
+        "materials": [
+          "gold",
+          "fire opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "base_value_cp": 250000,
+        "description": "A fire opal hangs from delicate gold links.",
+        "materials": [
+          "gold",
+          "fire opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "platinum_bracelet",
+    "name": "Platinum Bracelet",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "base_value_cp": 250000,
+        "description": "A sapphire anchors the platinum band.",
+        "materials": [
+          "platinum",
+          "sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "bracelet",
+        "base_value_cp": 250000,
+        "description": "An emerald anchors the platinum band.",
+        "materials": [
+          "platinum",
+          "emerald"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "jeweled_anklet",
+    "name": "Jeweled Anklet",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "anklet",
+        "base_value_cp": 250000,
+        "description": "Small gems encircle the ankle.",
+        "materials": [
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "anklet",
+        "base_value_cp": 250000,
+        "description": "Small gems encircle the ankle.",
+        "materials": [
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "aquamarine_circlet",
+    "name": "Aquamarine Circlet",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "circlet",
+        "base_value_cp": 250000,
+        "description": "Four aquamarines mark the quarters of a gold circlet.",
+        "materials": [
+          "gold",
+          "aquamarine"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "circlet",
+        "base_value_cp": 250000,
+        "description": "Four aquamarines mark the quarters of a gold circlet.",
+        "materials": [
+          "gold",
+          "aquamarine"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "pink_pearl_necklace",
+    "name": "Pink Pearl Necklace",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "base_value_cp": 250000,
+        "description": "A strand of tiny rose-colored pearls.",
+        "materials": [
+          "pink pearl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "necklace",
+        "base_value_cp": 250000,
+        "description": "A strand of tiny rose-colored pearls.",
+        "materials": [
+          "pink pearl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 2,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "royal_gold_crown",
+    "name": "Royal Gold Crown",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "crown",
+        "base_value_cp": 750000,
+        "description": "Jewels stud the points of a gold crown.",
+        "materials": [
+          "gold",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 7,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "crown",
+        "base_value_cp": 750000,
+        "description": "Jewels stud the points of a gold crown.",
+        "materials": [
+          "gold",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 7,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "royal_platinum_ring",
+    "name": "Royal Platinum Ring",
+    "tags": [
+      "treasure",
+      "art_object"
+    ],
+    "editions": {
+      "2014": {
+        "category": "jewelry",
+        "subcategory": "ring",
+        "base_value_cp": 750000,
+        "description": "An elaborate cluster of jewels rises above a platinum band.",
+        "materials": [
+          "platinum",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 7,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "jewelry",
+        "subcategory": "ring",
+        "base_value_cp": 750000,
+        "description": "An elaborate cluster of jewels rises above a platinum band.",
+        "materials": [
+          "platinum",
+          "gemstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AArt%20Objects?expansion=33359",
+            "reference": "Chapter 7, 7,500 GP Art Objects"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  }
+]

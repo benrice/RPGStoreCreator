@@ -1,0 +1,2667 @@
+[
+  {
+    "id": "battleaxe",
+    "name": "Battleaxe",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "slashing",
+          "mastery": "Topple",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "slashing",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "blowgun",
+    "name": "Blowgun",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "range_ft": [
+            25,
+            100
+          ],
+          "properties": [
+            "Ammunition",
+            "Loading"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1",
+          "damage_type": "piercing",
+          "range_ft": [
+            25,
+            100
+          ],
+          "properties": [
+            "Ammunition",
+            "Loading"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "club",
+    "name": "Club",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 10,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "bludgeoning",
+          "mastery": "Slow",
+          "properties": [
+            "Light"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 10,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "bludgeoning",
+          "properties": [
+            "Light"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "dagger",
+    "name": "Dagger",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 200,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "piercing",
+          "mastery": "Nick",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Finesse",
+            "Light",
+            "Thrown"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 200,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "piercing",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Finesse",
+            "Light",
+            "Thrown"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "dart",
+    "name": "Dart",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5,
+        "weight_lb": 0.25,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d4",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Finesse",
+            "Thrown"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5,
+        "weight_lb": 0.25,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d4",
+          "damage_type": "piercing",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Finesse",
+            "Thrown"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "flail",
+    "name": "Flail",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "bludgeoning",
+          "mastery": "Sap",
+          "properties": []
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "bludgeoning",
+          "properties": []
+        }
+      }
+    }
+  },
+  {
+    "id": "glaive",
+    "name": "Glaive",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "slashing",
+          "mastery": "Graze",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "slashing",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "greataxe",
+    "name": "Greataxe",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 3000,
+        "weight_lb": 7.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d12",
+          "damage_type": "slashing",
+          "mastery": "Cleave",
+          "properties": [
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 3000,
+        "weight_lb": 7.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d12",
+          "damage_type": "slashing",
+          "properties": [
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "greatclub",
+    "name": "Greatclub",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 20,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "bludgeoning",
+          "mastery": "Push",
+          "properties": [
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 20,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "bludgeoning",
+          "properties": [
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "2d6",
+          "damage_type": "slashing",
+          "mastery": "Graze",
+          "properties": [
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "2d6",
+          "damage_type": "slashing",
+          "properties": [
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "halberd",
+    "name": "Halberd",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "slashing",
+          "mastery": "Cleave",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "slashing",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "hand_crossbow",
+    "name": "Hand Crossbow",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 7500,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "range_ft": [
+            30,
+            120
+          ],
+          "properties": [
+            "Ammunition",
+            "Light",
+            "Loading"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 7500,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "range_ft": [
+            30,
+            120
+          ],
+          "properties": [
+            "Ammunition",
+            "Light",
+            "Loading"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "handaxe",
+    "name": "Handaxe",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "slashing",
+          "mastery": "Vex",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Light",
+            "Thrown"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "slashing",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Light",
+            "Thrown"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "heavy_crossbow",
+    "name": "Heavy Crossbow",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 18.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d10",
+          "damage_type": "piercing",
+          "mastery": "Push",
+          "range_ft": [
+            100,
+            400
+          ],
+          "properties": [
+            "Ammunition",
+            "Heavy",
+            "Loading",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 18.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d10",
+          "damage_type": "piercing",
+          "range_ft": [
+            100,
+            400
+          ],
+          "properties": [
+            "Ammunition",
+            "Heavy",
+            "Loading",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "javelin",
+    "name": "Javelin",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 50,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "mastery": "Slow",
+          "range_ft": [
+            30,
+            120
+          ],
+          "properties": [
+            "Thrown"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 50,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "range_ft": [
+            30,
+            120
+          ],
+          "properties": [
+            "Thrown"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "lance",
+    "name": "Lance",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "piercing",
+          "mastery": "Topple",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed (unless mounted)"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 6.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d12",
+          "damage_type": "piercing",
+          "properties": [
+            "Reach",
+            "Special"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "light_crossbow",
+    "name": "Light Crossbow",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 5.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "mastery": "Slow",
+          "range_ft": [
+            80,
+            320
+          ],
+          "properties": [
+            "Ammunition",
+            "Loading",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 5.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "range_ft": [
+            80,
+            320
+          ],
+          "properties": [
+            "Ammunition",
+            "Loading",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "light_hammer",
+    "name": "Light Hammer",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 200,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "bludgeoning",
+          "mastery": "Nick",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Light",
+            "Thrown"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 200,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "bludgeoning",
+          "range_ft": [
+            20,
+            60
+          ],
+          "properties": [
+            "Light",
+            "Thrown"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "longbow",
+    "name": "Longbow",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "mastery": "Slow",
+          "range_ft": [
+            150,
+            600
+          ],
+          "properties": [
+            "Ammunition",
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 5000,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ],
+          "availability": "limited"
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "range_ft": [
+            150,
+            600
+          ],
+          "properties": [
+            "Ammunition",
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "longsword",
+    "name": "Longsword",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1500,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "slashing",
+          "mastery": "Sap",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1500,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "slashing",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "mace",
+    "name": "Mace",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "bludgeoning",
+          "mastery": "Sap",
+          "properties": []
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "bludgeoning",
+          "properties": []
+        }
+      }
+    }
+  },
+  {
+    "id": "maul",
+    "name": "Maul",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "2d6",
+          "damage_type": "bludgeoning",
+          "mastery": "Topple",
+          "properties": [
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "2d6",
+          "damage_type": "bludgeoning",
+          "properties": [
+            "Heavy",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "morningstar",
+    "name": "Morningstar",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1500,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "mastery": "Sap",
+          "properties": []
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1500,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "properties": []
+        }
+      }
+    }
+  },
+  {
+    "id": "musket",
+    "name": "Musket",
+    "tags": [
+      "firearm"
+    ],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 50000,
+        "weight_lb": 10.0,
+        "supply": {
+          "merchant_types": [
+            "gunsmith"
+          ],
+          "availability": "exceptional",
+          "restockable": false
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d12",
+          "damage_type": "piercing",
+          "mastery": "Slow",
+          "range_ft": [
+            40,
+            120
+          ],
+          "properties": [
+            "Ammunition",
+            "Loading",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "pike",
+    "name": "Pike",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 18.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "piercing",
+          "mastery": "Push",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 18.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d10",
+          "damage_type": "piercing",
+          "properties": [
+            "Heavy",
+            "Reach",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "pistol",
+    "name": "Pistol",
+    "tags": [
+      "firearm"
+    ],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 25000,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "gunsmith"
+          ],
+          "availability": "exceptional",
+          "restockable": false
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "ranged",
+          "damage": "1d10",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "range_ft": [
+            30,
+            90
+          ],
+          "properties": [
+            "Ammunition",
+            "Loading"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "quarterstaff",
+    "name": "Quarterstaff",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 20,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "bludgeoning",
+          "mastery": "Topple",
+          "versatile_damage": "1d8",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 20,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "bludgeoning",
+          "versatile_damage": "1d8",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "rapier",
+    "name": "Rapier",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "properties": [
+            "Finesse"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "properties": [
+            "Finesse"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "scimitar",
+    "name": "Scimitar",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "slashing",
+          "mastery": "Nick",
+          "properties": [
+            "Finesse",
+            "Light"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "slashing",
+          "properties": [
+            "Finesse",
+            "Light"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "range_ft": [
+            80,
+            320
+          ],
+          "properties": [
+            "Ammunition",
+            "Two-handed"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "bowyer"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "range_ft": [
+            80,
+            320
+          ],
+          "properties": [
+            "Ammunition",
+            "Two-handed"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "shortsword",
+    "name": "Shortsword",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "mastery": "Vex",
+          "properties": [
+            "Finesse",
+            "Light"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "properties": [
+            "Finesse",
+            "Light"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sickle",
+    "name": "Sickle",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "slashing",
+          "mastery": "Nick",
+          "properties": [
+            "Light"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "slashing",
+          "properties": [
+            "Light"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sling",
+    "name": "Sling",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 10,
+        "weight_lb": null,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d4",
+          "damage_type": "bludgeoning",
+          "mastery": "Slow",
+          "range_ft": [
+            30,
+            120
+          ],
+          "properties": [
+            "Ammunition"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_ranged",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 10,
+        "weight_lb": null,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith",
+            "general_goods"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "ranged",
+          "damage": "1d4",
+          "damage_type": "bludgeoning",
+          "range_ft": [
+            30,
+            120
+          ],
+          "properties": [
+            "Ammunition"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "spear",
+    "name": "Spear",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "mastery": "Sap",
+          "range_ft": [
+            20,
+            60
+          ],
+          "versatile_damage": "1d8",
+          "properties": [
+            "Thrown",
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "simple_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "simple",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "range_ft": [
+            20,
+            60
+          ],
+          "versatile_damage": "1d8",
+          "properties": [
+            "Thrown",
+            "Versatile"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "trident",
+    "name": "Trident",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "mastery": "Topple",
+          "range_ft": [
+            20,
+            60
+          ],
+          "versatile_damage": "1d10",
+          "properties": [
+            "Thrown",
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d6",
+          "damage_type": "piercing",
+          "range_ft": [
+            20,
+            60
+          ],
+          "versatile_damage": "1d8",
+          "properties": [
+            "Thrown",
+            "Versatile"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "war_pick",
+    "name": "War Pick",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "mastery": "Sap",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "piercing",
+          "properties": []
+        }
+      }
+    }
+  },
+  {
+    "id": "warhammer",
+    "name": "Warhammer",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1500,
+        "weight_lb": 5.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "bludgeoning",
+          "mastery": "Push",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 1500,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d8",
+          "damage_type": "bludgeoning",
+          "versatile_damage": "1d10",
+          "properties": [
+            "Versatile"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "whip",
+    "name": "Whip",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 200,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "slashing",
+          "mastery": "Slow",
+          "properties": [
+            "Finesse",
+            "Reach"
+          ]
+        }
+      },
+      "2014": {
+        "category": "weapon",
+        "subcategory": "martial_melee",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Weapons"
+          }
+        ],
+        "base_value_cp": 200,
+        "weight_lb": 3.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "weaponsmith"
+          ]
+        },
+        "weapon": {
+          "weapon_class": "martial",
+          "range_type": "melee",
+          "damage": "1d4",
+          "damage_type": "slashing",
+          "properties": [
+            "Finesse",
+            "Reach"
+          ]
+        }
+      }
+    }
+  }
+]

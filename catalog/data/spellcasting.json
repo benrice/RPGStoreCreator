@@ -1,0 +1,582 @@
+[
+  {
+    "id": "amulet",
+    "name": "Amulet",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "holy_symbol",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "holy_symbol",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "arcane_crystal",
+    "name": "Arcane Crystal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "arcane_orb",
+    "name": "Arcane Orb",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2000,
+        "weight_lb": 3.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2000,
+        "weight_lb": 3.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "arcane_rod",
+    "name": "Arcane Rod",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 2.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "arcane_staff",
+    "name": "Arcane Staff",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "arcane_wand",
+    "name": "Arcane Wand",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "arcane_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "component_pouch",
+    "name": "Component Pouch",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "category": "spellcasting",
+        "subcategory": "component_pouch",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2500,
+        "weight_lb": 2.0,
+        "category": "spellcasting",
+        "subcategory": "component_pouch",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "emblem",
+    "name": "Emblem",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "category": "spellcasting",
+        "subcategory": "holy_symbol",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "category": "spellcasting",
+        "subcategory": "holy_symbol",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "reliquary",
+    "name": "Reliquary",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "category": "spellcasting",
+        "subcategory": "holy_symbol",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 2.0,
+        "category": "spellcasting",
+        "subcategory": "holy_symbol",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "temple"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "spellbook",
+    "name": "Spellbook",
+    "editions": {
+      "2014": {
+        "base_value_cp": 5000,
+        "weight_lb": 3.0,
+        "category": "spellcasting",
+        "subcategory": "spellbook",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "magic"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sprig_of_mistletoe",
+    "name": "Sprig of Mistletoe",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "totem",
+    "name": "Totem",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "wooden_staff",
+    "name": "Wooden Staff",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "yew_wand",
+    "name": "Yew Wand",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "weight_lb": 1.0,
+        "category": "spellcasting",
+        "subcategory": "druidic_focus",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "druid",
+            "general_goods"
+          ]
+        }
+      }
+    }
+  }
+]

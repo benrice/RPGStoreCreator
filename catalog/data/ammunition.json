@@ -1,0 +1,260 @@
+[
+  {
+    "id": "arrows",
+    "name": "Arrows",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "ammunition",
+        "subcategory": "arrows",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods",
+            "bowyer"
+          ]
+        },
+        "units_per_package": 20,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      },
+      "2014": {
+        "category": "ammunition",
+        "subcategory": "arrows",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods",
+            "bowyer"
+          ]
+        },
+        "units_per_package": 20,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      }
+    }
+  },
+  {
+    "id": "blowgun_needles",
+    "name": "Blowgun Needles",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "ammunition",
+        "subcategory": "blowgun_needles",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods"
+          ]
+        },
+        "units_per_package": 50,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      },
+      "2014": {
+        "category": "ammunition",
+        "subcategory": "blowgun_needles",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 1.0,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods"
+          ]
+        },
+        "units_per_package": 50,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      }
+    }
+  },
+  {
+    "id": "crossbow_bolts",
+    "name": "Crossbow Bolts",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "ammunition",
+        "subcategory": "crossbow_bolts",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 1.5,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods",
+            "bowyer"
+          ]
+        },
+        "units_per_package": 20,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      },
+      "2014": {
+        "category": "ammunition",
+        "subcategory": "crossbow_bolts",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 100,
+        "weight_lb": 1.5,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods",
+            "bowyer"
+          ]
+        },
+        "units_per_package": 20,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      }
+    }
+  },
+  {
+    "id": "firearm_bullets",
+    "name": "Firearm Bullets",
+    "tags": [
+      "firearm"
+    ],
+    "editions": {
+      "2024": {
+        "category": "ammunition",
+        "subcategory": "firearm_bullets",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 300,
+        "weight_lb": 2.0,
+        "supply": {
+          "merchant_types": [
+            "gunsmith"
+          ],
+          "availability": "exceptional",
+          "restockable": false
+        },
+        "units_per_package": 10,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      }
+    }
+  },
+  {
+    "id": "sling_bullets",
+    "name": "Sling Bullets",
+    "tags": [],
+    "editions": {
+      "2024": {
+        "category": "ammunition",
+        "subcategory": "sling_bullets",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 4,
+        "weight_lb": 1.5,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods"
+          ]
+        },
+        "units_per_package": 20,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      },
+      "2014": {
+        "category": "ammunition",
+        "subcategory": "sling_bullets",
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Ammunition"
+          }
+        ],
+        "base_value_cp": 4,
+        "weight_lb": 1.5,
+        "supply": {
+          "merchant_types": [
+            "blacksmith",
+            "general_goods"
+          ]
+        },
+        "units_per_package": 20,
+        "unit": "pack",
+        "stackable": true,
+        "consumable": true
+      }
+    }
+  }
+]

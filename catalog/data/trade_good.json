@@ -1,0 +1,966 @@
+[
+  {
+    "id": "wheat",
+    "name": "Wheat",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "staple",
+        "base_value_cp": 1,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "miller"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "staple",
+        "base_value_cp": 1,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "miller"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "flour",
+    "name": "Flour",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "staple",
+        "base_value_cp": 2,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "miller",
+            "bakery"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "staple",
+        "base_value_cp": 2,
+        "unit": "lb",
+        "units_per_package": 2,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "miller",
+            "bakery"
+          ]
+        },
+        "weight_lb": 2
+      }
+    }
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "staple",
+        "base_value_cp": 5,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "spice_merchant"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "staple",
+        "base_value_cp": 5,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "spice_merchant"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 100,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 100,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "cinnamon",
+    "name": "Cinnamon",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 200,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 200,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "pepper",
+    "name": "Pepper",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 200,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 200,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "cloves",
+    "name": "Cloves",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 300,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 300,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "saffron",
+    "name": "Saffron",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 1500,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "spice",
+        "base_value_cp": 1500,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": true,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "spice_merchant",
+            "apothecary"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "iron",
+    "name": "Iron",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 10,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "blacksmith"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 10,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "blacksmith"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "copper",
+    "name": "Copper",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 50,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "blacksmith"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 50,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "blacksmith"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 500,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "jeweler"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 500,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "jeweler"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 5000,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "jeweler"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 5000,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "jeweler"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "platinum",
+    "name": "Platinum",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 50000,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "jeweler"
+          ]
+        },
+        "weight_lb": 1
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "metal",
+        "base_value_cp": 50000,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "metal_merchant",
+            "jeweler"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "canvas",
+    "name": "Canvas",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 10,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 10,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "cotton_cloth",
+    "name": "Cotton Cloth",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 50,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 50,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "linen",
+    "name": "Linen",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 500,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 500,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "silk",
+    "name": "Silk",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 1000,
+        "unit": "sq_yd",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        }
+      },
+      "2024": {
+        "category": "trade_good",
+        "subcategory": "textile",
+        "base_value_cp": 1000,
+        "unit": "lb",
+        "units_per_package": 1,
+        "stackable": true,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "tailor",
+            "textile_merchant"
+          ]
+        },
+        "weight_lb": 1
+      }
+    }
+  }
+]

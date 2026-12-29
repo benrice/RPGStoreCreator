@@ -1,0 +1,235 @@
+[
+  {
+    "id": "common_clothes",
+    "name": "Common Clothes",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "weight_lb": 3.0,
+        "category": "clothing",
+        "subcategory": "common_clothes",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "costume",
+    "name": "Costume",
+    "editions": {
+      "2014": {
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "category": "clothing",
+        "subcategory": "costume",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 500,
+        "weight_lb": 4.0,
+        "category": "clothing",
+        "subcategory": "costume",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "fine_clothes",
+    "name": "Fine Clothes",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1500,
+        "weight_lb": 6.0,
+        "category": "clothing",
+        "subcategory": "fine_clothes",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1500,
+        "weight_lb": 6.0,
+        "category": "clothing",
+        "subcategory": "fine_clothes",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "robe",
+    "name": "Robe",
+    "editions": {
+      "2014": {
+        "base_value_cp": 100,
+        "weight_lb": 4.0,
+        "category": "clothing",
+        "subcategory": "robe",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 100,
+        "weight_lb": 4.0,
+        "category": "clothing",
+        "subcategory": "robe",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "travelers_clothes",
+    "name": "Traveler's Clothes",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "weight_lb": 4.0,
+        "category": "clothing",
+        "subcategory": "travelers_clothes",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 200,
+        "weight_lb": 4.0,
+        "category": "clothing",
+        "subcategory": "travelers_clothes",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Adventuring Gear"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tailor"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "vestments",
+    "name": "Vestments",
+    "editions": {
+      "2014": {
+        "category": "clothing",
+        "subcategory": "vestments",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Equipment Packs"
+          }
+        ],
+        "supply": {
+          "tradeable": false,
+          "restockable": false,
+          "availability": "unavailable"
+        }
+      }
+    }
+  }
+]

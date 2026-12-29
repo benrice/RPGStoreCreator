@@ -1,0 +1,529 @@
+[
+  {
+    "id": "carriage",
+    "name": "Carriage",
+    "tags": [
+      "land_vehicle"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 10000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 600
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 10000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 600
+      }
+    }
+  },
+  {
+    "id": "cart",
+    "name": "Cart",
+    "tags": [
+      "land_vehicle"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 1500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 200
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 1500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 200
+      }
+    }
+  },
+  {
+    "id": "chariot",
+    "name": "Chariot",
+    "tags": [
+      "land_vehicle"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 25000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 100
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 25000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 100
+      }
+    }
+  },
+  {
+    "id": "sled",
+    "name": "Sled",
+    "tags": [
+      "land_vehicle"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 2000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 300
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 2000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 300
+      }
+    }
+  },
+  {
+    "id": "wagon",
+    "name": "Wagon",
+    "tags": [
+      "land_vehicle"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 3500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 400
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "land",
+        "base_value_cp": 3500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "wheelwright"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 400
+      }
+    }
+  },
+  {
+    "id": "galley",
+    "name": "Galley",
+    "tags": [
+      "waterborne"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 3000000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 3000000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "keelboat",
+    "name": "Keelboat",
+    "tags": [
+      "waterborne"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 300000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 300000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "longship",
+    "name": "Longship",
+    "tags": [
+      "waterborne"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 1000000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 1000000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "rowboat",
+    "name": "Rowboat",
+    "tags": [
+      "waterborne"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 5000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 5000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "sailing_ship",
+    "name": "Sailing Ship",
+    "tags": [
+      "waterborne"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 1000000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 1000000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "warship",
+    "name": "Warship",
+    "tags": [
+      "waterborne"
+    ],
+    "editions": {
+      "2014": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 2500000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "vehicle",
+        "subcategory": "water",
+        "base_value_cp": 2500000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Waterborne Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "shipwright"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  }
+]

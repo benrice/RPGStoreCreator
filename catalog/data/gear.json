@@ -3469,5 +3469,863 @@
         }
       }
     }
+  },
+  {
+    "id": "bit_and_bridle",
+    "name": "Bit and Bridle",
+    "tags": [
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 200,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 1
+      }
+    }
+  },
+  {
+    "id": "saddlebags",
+    "name": "Saddlebags",
+    "tags": [
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 400,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 8
+      }
+    }
+  },
+  {
+    "id": "pack_saddle",
+    "name": "Pack Saddle",
+    "tags": [
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Saddles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 15
+      }
+    }
+  },
+  {
+    "id": "riding_saddle",
+    "name": "Riding Saddle",
+    "tags": [
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 1000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Saddles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 25
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 1000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 25,
+        "description": "Includes bit, bridle, reins and fittings."
+      }
+    }
+  },
+  {
+    "id": "military_saddle",
+    "name": "Military Saddle",
+    "tags": [
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 2000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Saddles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 30
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 2000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 30,
+        "description": "Includes bit, bridle, reins and fittings."
+      }
+    }
+  },
+  {
+    "id": "exotic_saddle",
+    "name": "Exotic Saddle",
+    "tags": [
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 6000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Saddles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 40
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "tack",
+        "base_value_cp": 6000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "saddler"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 40,
+        "description": "Includes bit, bridle, reins and fittings."
+      }
+    }
+  },
+  {
+    "id": "breastplate_barding",
+    "name": "Breastplate Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 160000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 40.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 160000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 40.0
+      }
+    },
+    "base_item_id": "breastplate"
+  },
+  {
+    "id": "chain_mail_barding",
+    "name": "Chain Mail Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 30000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 110.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 30000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 110.0
+      }
+    },
+    "base_item_id": "chain_mail"
+  },
+  {
+    "id": "chain_shirt_barding",
+    "name": "Chain Shirt Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 20000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 40.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 20000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 40.0
+      }
+    },
+    "base_item_id": "chain_shirt"
+  },
+  {
+    "id": "half_plate_barding",
+    "name": "Half Plate Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 300000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 80.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 300000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 80.0
+      }
+    },
+    "base_item_id": "half_plate_armor"
+  },
+  {
+    "id": "hide_barding",
+    "name": "Hide Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 4000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 24.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 4000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 24.0
+      }
+    },
+    "base_item_id": "hide_armor"
+  },
+  {
+    "id": "leather_barding",
+    "name": "Leather Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 4000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 20.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 4000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 20.0
+      }
+    },
+    "base_item_id": "leather_armor"
+  },
+  {
+    "id": "padded_barding",
+    "name": "Padded Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 2000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 16.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 2000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 16.0
+      }
+    },
+    "base_item_id": "padded_armor"
+  },
+  {
+    "id": "plate_barding",
+    "name": "Plate Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 600000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 130.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 600000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 130.0
+      }
+    },
+    "base_item_id": "plate_armor"
+  },
+  {
+    "id": "ring_mail_barding",
+    "name": "Ring Mail Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 12000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 80.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 12000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 80.0
+      }
+    },
+    "base_item_id": "ring_mail"
+  },
+  {
+    "id": "scale_mail_barding",
+    "name": "Scale Mail Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 20000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 90.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 20000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 90.0
+      }
+    },
+    "base_item_id": "scale_mail"
+  },
+  {
+    "id": "splint_barding",
+    "name": "Splint Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 80000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 120.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 80000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 120.0
+      }
+    },
+    "base_item_id": "splint_armor"
+  },
+  {
+    "id": "studded_leather_barding",
+    "name": "Studded Leather Barding",
+    "tags": [
+      "barding",
+      "tack"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 18000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 26.0
+      },
+      "2024": {
+        "category": "gear",
+        "subcategory": "barding",
+        "base_value_cp": 18000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Barding and Armor"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "armorer"
+          ],
+          "availability": "limited"
+        },
+        "weight_lb": 26.0
+      }
+    },
+    "base_item_id": "studded_leather_armor"
   }
 ]

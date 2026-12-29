@@ -15,14 +15,14 @@ class EquipmentTests(unittest.TestCase):
     def test_coverage(self):
         def equipment(rows):
             return Counter(d.category for key, d in rows.items()
-                           if d.category in {"weapon", "armor", "ammunition"} or key == "net")
+                           if not d.magic and (d.category in {"weapon", "armor", "ammunition"} or key == "net"))
         self.assertEqual(equipment(self.current),
                          dict(weapon=38, armor=13, ammunition=5, gear=1))
         self.assertEqual(equipment(self.legacy),
                          dict(weapon=37, armor=13, ammunition=4))
         self.assertEqual(sum(len(i.editions) for i in self.items.values()
-                             if i.resolve().category in {"weapon", "armor", "ammunition"}
-                             or i.id == "net"), 111)
+                             if not i.resolve().magic and (i.resolve().category in {"weapon", "armor", "ammunition"}
+                             or i.id == "net")), 111)
 
     def test_fields(self):
         for item in self.items.values():

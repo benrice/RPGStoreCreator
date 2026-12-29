@@ -1,4 +1,4 @@
-# RPG Store Creator · v0.1.0
+# RPG Store Creator · v1.0.0
 
 Open web/index.html in a browser. For a stable local origin run
 `python -m http.server 8080 --directory web` and visit http://localhost:8080.
@@ -6,9 +6,16 @@ The browser stores one campaign locally. Clearing storage, changing origins or m
 
 ## Table test
 
-Compare Phandalin with Neverwinter. Sell a 40 gp jade idol to the village outfitter for 20 gp, reload, then buy it back. Try a Persuasion total at or above the displayed DC with a willing merchant. Check shop funds and history.
+Compare Phandalin with Neverwinter. Sell a 40 gp jade idol to the village outfitter for 20 gp, reload, then buy it back. Enter an agreed price directly to record a negotiated deal. Check shop funds and history.
 
-All prices and generation rules are editable house assumptions in web/index.html. Villages have two shops, towns four, cities six. Settlement size changes stock depth, quantity and purse. The DM decides whether a shop accepts a given item. Choose a catalog item or type a custom name and resale price. Offers start at half, with 10% improvement on a successful check. Totals round to copper, minimum one copper per unit.
+New settlements use the catalog snapshot in web/stock.js. Run
+`python -m catalog.export` to refresh it after editing the catalog.
+Villages get three shops, towns six and cities eight. Cities have two magic
+shops and can include one legendary item per magic shop by DM choice.
+Use the inventory search for a name, rarity, type or scroll level.
+Existing settlements retain their stock. Create a new settlement to try
+the new catalog. Offers start at half resale value. The DM can override
+the per-item deal price without changing the stock price.
 
 ## Tests
 

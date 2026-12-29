@@ -48,5 +48,705 @@
         }
       }
     }
+  },
+  {
+    "id": "ale_mug",
+    "name": "Ale (Mug)",
+    "editions": {
+      "2014": {
+        "base_value_cp": 4,
+        "stackable": true,
+        "consumable": true,
+        "unit": "mug",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 4,
+        "stackable": true,
+        "consumable": true,
+        "unit": "mug",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "ale_gallon",
+    "name": "Ale (Gallon)",
+    "editions": {
+      "2014": {
+        "base_value_cp": 20,
+        "stackable": true,
+        "consumable": true,
+        "unit": "gallon",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "wine_common",
+    "name": "Common Wine",
+    "editions": {
+      "2014": {
+        "base_value_cp": 20,
+        "stackable": true,
+        "consumable": true,
+        "unit": "pitcher",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 20,
+        "stackable": true,
+        "consumable": true,
+        "unit": "bottle",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "wine_fine",
+    "name": "Fine Wine",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "stackable": true,
+        "consumable": true,
+        "unit": "bottle",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1000,
+        "stackable": true,
+        "consumable": true,
+        "unit": "bottle",
+        "category": "provision",
+        "subcategory": "drink",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "bread",
+    "name": "Bread",
+    "editions": {
+      "2014": {
+        "base_value_cp": 2,
+        "stackable": true,
+        "consumable": true,
+        "unit": "loaf",
+        "category": "provision",
+        "subcategory": "food",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "bakery",
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2,
+        "stackable": true,
+        "consumable": true,
+        "unit": "loaf",
+        "category": "provision",
+        "subcategory": "food",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "bakery",
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese",
+    "editions": {
+      "2014": {
+        "base_value_cp": 10,
+        "stackable": true,
+        "consumable": true,
+        "unit": "hunk",
+        "category": "provision",
+        "subcategory": "food",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "stackable": true,
+        "consumable": true,
+        "unit": "wedge",
+        "category": "provision",
+        "subcategory": "food",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "general_goods",
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meat",
+    "name": "Meat",
+    "editions": {
+      "2014": {
+        "base_value_cp": 30,
+        "stackable": true,
+        "consumable": true,
+        "unit": "chunk",
+        "category": "provision",
+        "subcategory": "food",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "butcher",
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "banquet",
+    "name": "Banquet",
+    "editions": {
+      "2014": {
+        "base_value_cp": 1000,
+        "stackable": true,
+        "consumable": true,
+        "unit": "person",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meal_squalid",
+    "name": "Squalid Meal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 3,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 1,
+        "stackable": true,
+        "consumable": true,
+        "unit": "meal",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meal_poor",
+    "name": "Poor Meal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 6,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 2,
+        "stackable": true,
+        "consumable": true,
+        "unit": "meal",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meal_modest",
+    "name": "Modest Meal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 30,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 10,
+        "stackable": true,
+        "consumable": true,
+        "unit": "meal",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meal_comfortable",
+    "name": "Comfortable Meal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 50,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 20,
+        "stackable": true,
+        "consumable": true,
+        "unit": "meal",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meal_wealthy",
+    "name": "Wealthy Meal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 80,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 30,
+        "stackable": true,
+        "consumable": true,
+        "unit": "meal",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "meal_aristocratic",
+    "name": "Aristocratic Meal",
+    "editions": {
+      "2014": {
+        "base_value_cp": 200,
+        "stackable": true,
+        "consumable": true,
+        "unit": "day",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      },
+      "2024": {
+        "base_value_cp": 60,
+        "stackable": true,
+        "consumable": true,
+        "unit": "meal",
+        "category": "provision",
+        "subcategory": "meal",
+        "sources": [
+          {
+            "title": "Basic Rules 2024",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Food, Drink, and Lodging"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "inn",
+            "tavern"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "animal_feed",
+    "name": "Animal Feed",
+    "tags": [
+      "feed"
+    ],
+    "editions": {
+      "2014": {
+        "category": "provision",
+        "subcategory": "feed",
+        "base_value_cp": 5,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "general_goods",
+            "livestock_dealer"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 10,
+        "unit": "day",
+        "stackable": true,
+        "consumable": true
+      },
+      "2024": {
+        "category": "provision",
+        "subcategory": "feed",
+        "base_value_cp": 5,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Tack and Drawn Vehicles"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "general_goods",
+            "livestock_dealer"
+          ],
+          "availability": "common"
+        },
+        "weight_lb": 10,
+        "unit": "day",
+        "stackable": true,
+        "consumable": true
+      }
+    }
   }
 ]

@@ -1,6 +1,7 @@
 """Load all item definitions and select the stock candidates for a campaign."""
 from pathlib import Path
 from pydantic import TypeAdapter
+from .magic import expand_magic
 from .model import Definition, Edition, Item, Market, by_id
 
 DATA = Path(__file__).with_name("data")
@@ -20,13 +21,15 @@ def load_catalog(directory: Path = DATA) -> dict[str, Item]:
         items.extend(batch)
     if not items:
         raise ValueError(f"No items found in {directory}")
+    if directory.resolve() == DATA.resolve():
+        items.extend(list(expand_magic(items)))
     Market(items=items, services=[], settlements=[])
     return by_id(items)
 
 
 def select(items: dict[str, Item], *, edition: Edition = "2024",
            category: str | None = None, merchant: str | None = None,
-           firearms: bool = False) -> dict[str, Definition]:
+           firearms: bool = False, tag: str | None = None) -> dict[str, Definition]:
     """Use 2014 as fallback for 2024, but never leak newer records into 2014."""
     if edition not in ("2014", "2024"):
         raise ValueError("Expected 2014 or 2024")
@@ -35,6 +38,8 @@ def select(items: dict[str, Item], *, edition: Edition = "2024",
         if not item.active or ("firearm" in item.tags and not firearms):
             continue
         if edition == "2014" and edition not in item.editions:
+            continue
+        if tag and tag not in item.tags:
             continue
         definition = item.resolve(edition)
         if category and definition.category != category:

@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "azurite",
+    "name": "Azurite",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Ink blue with cloudy patches.",
+        "materials": [
+          "azurite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Ink blue with cloudy patches.",
+        "materials": [
+          "azurite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "banded_agate",
+    "name": "Banded Agate",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Ribboned in alternating colors.",
+        "materials": [
+          "banded agate"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Ribboned in alternating colors.",
+        "materials": [
+          "banded agate"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "blue_quartz",
+    "name": "Blue Quartz",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "A faint wash of sky blue.",
+        "materials": [
+          "blue quartz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "A faint wash of sky blue.",
+        "materials": [
+          "blue quartz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "eye_agate",
+    "name": "Eye Agate",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Nested rings around a dark spot.",
+        "materials": [
+          "eye agate"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Nested rings around a dark spot.",
+        "materials": [
+          "eye agate"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "hematite",
+    "name": "Hematite",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Metallic charcoal.",
+        "materials": [
+          "hematite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Metallic charcoal.",
+        "materials": [
+          "hematite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "lapis_lazuli",
+    "name": "Lapis Lazuli",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Gold specks in midnight blue.",
+        "materials": [
+          "lapis lazuli"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Gold specks in midnight blue.",
+        "materials": [
+          "lapis lazuli"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "malachite",
+    "name": "Malachite",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Curving stripes of forest green.",
+        "materials": [
+          "malachite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Curving stripes of forest green.",
+        "materials": [
+          "malachite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "moss_agate",
+    "name": "Moss Agate",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Branching inclusions like tiny ferns.",
+        "materials": [
+          "moss agate"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Branching inclusions like tiny ferns.",
+        "materials": [
+          "moss agate"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Glossy volcanic black.",
+        "materials": [
+          "obsidian"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Glossy volcanic black.",
+        "materials": [
+          "obsidian"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "rhodochrosite",
+    "name": "Rhodochrosite",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Soft blush pink.",
+        "materials": [
+          "rhodochrosite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Soft blush pink.",
+        "materials": [
+          "rhodochrosite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "tiger_eye",
+    "name": "Tiger Eye",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Honey streak across a brown surface.",
+        "materials": [
+          "tiger eye"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Honey streak across a brown surface.",
+        "materials": [
+          "tiger eye"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "turquoise",
+    "name": "Turquoise",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Bright robin’s egg blue.",
+        "materials": [
+          "turquoise"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 1000,
+        "description": "Bright robin’s egg blue.",
+        "materials": [
+          "turquoise"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 10 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "bloodstone",
+    "name": "Bloodstone",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Crimson pinpoints on slate.",
+        "materials": [
+          "bloodstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Crimson pinpoints on slate.",
+        "materials": [
+          "bloodstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "carnelian",
+    "name": "Carnelian",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Burnt orange.",
+        "materials": [
+          "carnelian"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Burnt orange.",
+        "materials": [
+          "carnelian"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "chalcedony",
+    "name": "Chalcedony",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Milky white.",
+        "materials": [
+          "chalcedony"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Milky white.",
+        "materials": [
+          "chalcedony"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "chrysoprase",
+    "name": "Chrysoprase",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Apple green.",
+        "materials": [
+          "chrysoprase"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Apple green.",
+        "materials": [
+          "chrysoprase"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "citrine",
+    "name": "Citrine",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Pale amber tint.",
+        "materials": [
+          "citrine"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Pale amber tint.",
+        "materials": [
+          "citrine"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Earthy brown or dark blue.",
+        "materials": [
+          "jasper"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Earthy brown or dark blue.",
+        "materials": [
+          "jasper"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "moonstone",
+    "name": "Moonstone",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Blue sheen on ivory.",
+        "materials": [
+          "moonstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Blue sheen on ivory.",
+        "materials": [
+          "moonstone"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Black or white, sometimes striped.",
+        "materials": [
+          "onyx"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Black or white, sometimes striped.",
+        "materials": [
+          "onyx"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "quartz",
+    "name": "Quartz",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Clear to smoky.",
+        "materials": [
+          "quartz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Clear to smoky.",
+        "materials": [
+          "quartz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "sardonyx",
+    "name": "Sardonyx",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Brick and cream stripes.",
+        "materials": [
+          "sardonyx"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Brick and cream stripes.",
+        "materials": [
+          "sardonyx"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "star_rose_quartz",
+    "name": "Star Rose Quartz",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Pink with a star of light.",
+        "materials": [
+          "star rose quartz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Pink with a star of light.",
+        "materials": [
+          "star rose quartz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "zircon",
+    "name": "Zircon",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Pale sea green.",
+        "materials": [
+          "zircon"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 5000,
+        "description": "Pale sea green.",
+        "materials": [
+          "zircon"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 50 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "common"
+        }
+      }
+    }
+  },
+  {
+    "id": "amber",
+    "name": "Amber",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Warm honey.",
+        "materials": [
+          "amber"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Warm honey.",
+        "materials": [
+          "amber"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "amethyst",
+    "name": "Amethyst",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Rich violet.",
+        "materials": [
+          "amethyst"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Rich violet.",
+        "materials": [
+          "amethyst"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "chrysoberyl",
+    "name": "Chrysoberyl",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Green with a lemon tint.",
+        "materials": [
+          "chrysoberyl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Green with a lemon tint.",
+        "materials": [
+          "chrysoberyl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "coral",
+    "name": "Coral",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Vivid scarlet.",
+        "materials": [
+          "coral"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Vivid scarlet.",
+        "materials": [
+          "coral"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "garnet",
+    "name": "Garnet",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Wine red, violet or earthy green.",
+        "materials": [
+          "garnet"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Wine red, violet or earthy green.",
+        "materials": [
+          "garnet"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "jade",
+    "name": "Jade",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Ivory to forest green.",
+        "materials": [
+          "jade"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Ivory to forest green.",
+        "materials": [
+          "jade"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "jet",
+    "name": "Jet",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Velvety black.",
+        "materials": [
+          "jet"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Velvety black.",
+        "materials": [
+          "jet"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "pearl",
+    "name": "Pearl",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Cream or blush with a satin sheen.",
+        "materials": [
+          "pearl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Cream or blush with a satin sheen.",
+        "materials": [
+          "pearl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "spinel",
+    "name": "Spinel",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Russet, scarlet or forest green.",
+        "materials": [
+          "spinel"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Russet, scarlet or forest green.",
+        "materials": [
+          "spinel"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "tourmaline",
+    "name": "Tourmaline",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Green, blue, russet or red.",
+        "materials": [
+          "tourmaline"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 10000,
+        "description": "Green, blue, russet or red.",
+        "materials": [
+          "tourmaline"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 100 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "limited"
+        }
+      }
+    }
+  },
+  {
+    "id": "alexandrite",
+    "name": "Alexandrite",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Dark bottle green.",
+        "materials": [
+          "alexandrite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Dark bottle green.",
+        "materials": [
+          "alexandrite"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "aquamarine",
+    "name": "Aquamarine",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Clear lagoon blue.",
+        "materials": [
+          "aquamarine"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Clear lagoon blue.",
+        "materials": [
+          "aquamarine"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "black_pearl",
+    "name": "Black Pearl",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Dark with a mirror sheen.",
+        "materials": [
+          "black pearl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Dark with a mirror sheen.",
+        "materials": [
+          "black pearl"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "blue_spinel",
+    "name": "Blue Spinel",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Ink blue.",
+        "materials": [
+          "blue spinel"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Ink blue.",
+        "materials": [
+          "blue spinel"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "peridot",
+    "name": "Peridot",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Olive with yellow highlights.",
+        "materials": [
+          "peridot"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Olive with yellow highlights.",
+        "materials": [
+          "peridot"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "topaz",
+    "name": "Topaz",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Sunlit gold.",
+        "materials": [
+          "topaz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 50000,
+        "description": "Sunlit gold.",
+        "materials": [
+          "topaz"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 500 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "black_opal",
+    "name": "Black Opal",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Glints of gold over a dark ground.",
+        "materials": [
+          "black opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Glints of gold over a dark ground.",
+        "materials": [
+          "black opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "blue_sapphire",
+    "name": "Blue Sapphire",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Cornflower blue.",
+        "materials": [
+          "blue sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Cornflower blue.",
+        "materials": [
+          "blue sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "emerald",
+    "name": "Emerald",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Intense green.",
+        "materials": [
+          "emerald"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Intense green.",
+        "materials": [
+          "emerald"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "fire_opal",
+    "name": "Fire Opal",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Flame red.",
+        "materials": [
+          "fire opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Flame red.",
+        "materials": [
+          "fire opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "opal",
+    "name": "Opal",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Green and gold flashes on pale blue.",
+        "materials": [
+          "opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Green and gold flashes on pale blue.",
+        "materials": [
+          "opal"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "star_ruby",
+    "name": "Star Ruby",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "A bright star on crimson.",
+        "materials": [
+          "star ruby"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "A bright star on crimson.",
+        "materials": [
+          "star ruby"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "star_sapphire",
+    "name": "Star Sapphire",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "A bright star on blue.",
+        "materials": [
+          "star sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "A bright star on blue.",
+        "materials": [
+          "star sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "yellow_sapphire",
+    "name": "Yellow Sapphire",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Lemon to golden yellow.",
+        "materials": [
+          "yellow sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 100000,
+        "description": "Lemon to golden yellow.",
+        "materials": [
+          "yellow sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 1,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "scarce"
+        }
+      }
+    }
+  },
+  {
+    "id": "black_sapphire",
+    "name": "Black Sapphire",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Dark with sharp points of light.",
+        "materials": [
+          "black sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Dark with sharp points of light.",
+        "materials": [
+          "black sapphire"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Colorless or tinted blue, pink, yellow or brown.",
+        "materials": [
+          "diamond"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Colorless or tinted blue, pink, yellow or brown.",
+        "materials": [
+          "diamond"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "jacinth",
+    "name": "Jacinth",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Ember orange.",
+        "materials": [
+          "jacinth"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Ember orange.",
+        "materials": [
+          "jacinth"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "tags": [
+      "treasure",
+      "gemstone"
+    ],
+    "editions": {
+      "2014": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Scarlet to deep crimson.",
+        "materials": [
+          "ruby"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2014)",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/dmg-2014/treasure",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      },
+      "2024": {
+        "category": "gem",
+        "subcategory": "gemstone",
+        "base_value_cp": 500000,
+        "description": "Scarlet to deep crimson.",
+        "materials": [
+          "ruby"
+        ],
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3AGemstones?expansion=33359",
+            "reference": "Chapter 7, 5,000 GP Gemstones"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "jeweler"
+          ],
+          "availability": "exceptional"
+        }
+      }
+    }
+  }
+]

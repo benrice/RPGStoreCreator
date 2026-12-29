@@ -1,0 +1,755 @@
+[
+  {
+    "id": "chicken",
+    "name": "Chicken",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 2,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 2,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "goat",
+    "name": "Goat",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 100,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 100,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "sheep",
+    "name": "Sheep",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 200,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 200,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "pig",
+    "name": "Pig",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 300,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 300,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "cow",
+    "name": "Cow",
+    "tags": [
+      "trade_good"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 1000,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 1000,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "ox",
+    "name": "Ox",
+    "tags": [
+      "trade_good",
+      "draft"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 1500,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Basic Rules 2014",
+            "kind": "official",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "livestock",
+        "base_value_cp": 1500,
+        "unit": "head",
+        "units_per_package": 1,
+        "stackable": false,
+        "consumable": false,
+        "sources": [
+          {
+            "title": "Dungeon Master's Guide (2024)",
+            "kind": "official",
+            "url": "https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359",
+            "reference": "Trade Goods"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "livestock_dealer"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "camel",
+    "name": "Camel",
+    "tags": [
+      "mount",
+      "pack_animal"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 5000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "limited"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 5000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "limited"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "donkey",
+    "name": "Donkey",
+    "tags": [
+      "pack_animal",
+      "draft"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "pack_animal",
+        "base_value_cp": 800,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "livestock_dealer"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "elephant",
+    "name": "Elephant",
+    "tags": [
+      "mount",
+      "pack_animal"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 20000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "exotic_animal_dealer"
+          ],
+          "availability": "exceptional"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 20000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "exotic_animal_dealer"
+          ],
+          "availability": "exceptional"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "draft_horse",
+    "name": "Draft Horse",
+    "tags": [
+      "draft"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "draft",
+        "base_value_cp": 5000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "draft",
+        "base_value_cp": 5000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "riding_horse",
+    "name": "Riding Horse",
+    "tags": [
+      "mount"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 7500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 7500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "mastiff",
+    "name": "Mastiff",
+    "tags": [
+      "mount",
+      "companion",
+      "working_animal"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 2500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "animal_trainer",
+            "animal_merchant"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 2500,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "animal_trainer",
+            "animal_merchant"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "mule",
+    "name": "Mule",
+    "tags": [
+      "pack_animal",
+      "draft"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "pack_animal",
+        "base_value_cp": 800,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "livestock_dealer"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "pack_animal",
+        "base_value_cp": 800,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable",
+            "livestock_dealer"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "pony",
+    "name": "Pony",
+    "tags": [
+      "mount"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 3000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 3000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "common"
+        },
+        "unit": "head"
+      }
+    }
+  },
+  {
+    "id": "warhorse",
+    "name": "Warhorse",
+    "tags": [
+      "mount"
+    ],
+    "editions": {
+      "2014": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 40000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2014",
+            "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "scarce"
+        },
+        "unit": "head"
+      },
+      "2024": {
+        "category": "animal",
+        "subcategory": "mount",
+        "base_value_cp": 40000,
+        "sources": [
+          {
+            "kind": "official",
+            "title": "Basic Rules 2024",
+            "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+            "reference": "Mounts and Other Animals"
+          }
+        ],
+        "supply": {
+          "merchant_types": [
+            "stable"
+          ],
+          "availability": "scarce"
+        },
+        "unit": "head"
+      }
+    }
+  }
+]
